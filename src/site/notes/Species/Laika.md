@@ -14,7 +14,7 @@ Laika come in all shapes, sizes, and physical characteristics that evoke canine 
 **Speed**: 30 feet
 
 As an Laika, you have these special traits
-	***Bite***. You have sharp teeth you can use to make Unarmed Strikes with the Finesse property. When you deal damage with your bite, you can deal 1d8 Piercing damage plus your Strength modifier, instead of the normal damage of an Unarmed Strike. You can grapple with your bite.
+	***Bite***. You have sharp teeth you can use to make Unarmed Strikes with the Finesse property. When you hit with your bite and deal damage, you can deal 1d6 Piercing damage plus your ability modifier. You can grapple with your bite.
 	***Keen Senses***. You have proficiency in the Insight, Perception, or Survival skill.
 	***Laika Lineage***. You are part of a lineage that determines some of your traits. Choose a lineage from the Laika Lineages table. You gain the Trait benefit of that lineage immediately, and at character level 3, you gain the Pack Minded benefit.
 	***Pack Minded***. When an ally you can see within 30 feet of yourself fails a D20 Test, you can take a Reaction to encourage that ally. The target adds 1d6 to the total, possibly turning the failure into a success. You can use this trait a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.
@@ -25,7 +25,7 @@ As an Laika, you have these special traits
 | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
 | Confidant | You have Advantage on Intelligence, Wisdom, and Charisma saving throws.                                                                                 | You and the ally you help each gain a number of Temporary Hit Points equal to three times your Proficiency Bonus.                 |
 | Guardian  | When a creature damages you or your allies, you have Advantage on the next attack roll you make against that creature before the end of your next turn. | The next time you or the ally you help take damage within 1 minute, the target gains Resistance against that damage.              |
-| Seeker    | Your Speed increases to 35 feet                                                                                                                         | You and the ally you help each have Advantage on the next ability check or attack roll either of you make within the next minute. |
+| Seeker    | Your Speed increases to 35 feet. Your Long Jump distance is up to 20 feet and your High Jump distance is up to 10 feet with or without a running start. | You and the ally you help each have Advantage on the next ability check or attack roll either of you make within the next minute. |
 
 
 ### Species Lineup

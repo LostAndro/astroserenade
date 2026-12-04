@@ -53,23 +53,23 @@ As an Emotional Dji, you have these special traits.
 
 | Aspect    | Level 1            | Level 3            | Level 5                      |
 | --------- | ------------------ | ------------------ | ---------------------------- |
-| Friction  | [[Spells/Cantrips Listed/Friction\|Friction]]       | [[Spikeskin\|Spikeskin]]      | [[Spike Growth\|Spike Growth]]             |
-| Gravity   | [[Spells/Cantrips Listed/Soften Descent\|Soften Descent]] | [[Repulsing Palm\|Repulsing Palm]] | [[Gravity Lapse\|Gravity Lapse]]            |
-| Magnetism | [[Spells/Cantrips Listed/Magnetobolt\|Magnetobolt]]    | [[Magnetism\|Magnetism]]      | [[Arcanomagnetic Repulsion\|Arcanomagnetic Repulsion]] |
-| Time      | [[Spells/Cantrips Listed/Guidance\|Guidance]]       | [[Doom Future\|Doom Future]]    | [[Protection\|Protection]]               |
+| Friction  | [[Spells/Cantrips Listed/Friction\|Friction]]       | [[Spells/Level 1 spells listed/Spikeskin\|Spikeskin]]      | [[Spike Growth\|Spike Growth]]             |
+| Gravity   | [[Spells/Cantrips Listed/Soften Descent\|Soften Descent]] | [[Spells/Level 1 spells listed/Repulsing Palm\|Repulsing Palm]] | [[Gravity Lapse\|Gravity Lapse]]            |
+| Magnetism | [[Spells/Cantrips Listed/Magnetobolt\|Magnetobolt]]    | [[Spells/Level 1 spells listed/Magnetism\|Magnetism]]      | [[Arcanomagnetic Repulsion\|Arcanomagnetic Repulsion]] |
+| Time      | [[Spells/Cantrips Listed/Guidance\|Guidance]]       | [[Spells/Level 1 spells listed/Doom Future\|Doom Future]]    | [[Protection\|Protection]]               |
 ### Emotional Aspects
 
 | Aspect  | Level 3                     | Level 5             |
 | ------- | --------------------------- | ------------------- |
-| Anger   | [[Initiative\|Initiative]]              | [[Enrage\|Enrage]]          |
-| Fear    | [[Shackle\|Shackle]]                 | [[Frighten\|Frighten]]        |
-| Joy     | [[Epinephrine\|Epinephrine]]             | [[Enthusing Cheer\|Enthusing Cheer]] |
-| Sadness | [[Words of Discouragement\|Words of Discouragement]] | [[Calm Emotions\|Calm Emotions]]   |
+| Anger   | [[Spells/Level 1 spells listed/Initiative\|Initiative]]              | [[Enrage\|Enrage]]          |
+| Fear    | [[Spells/Level 1 spells listed/Shackle\|Shackle]]                 | [[Frighten\|Frighten]]        |
+| Joy     | [[Spells/Level 1 spells listed/Epinephrine\|Epinephrine]]             | [[Enthusing Cheer\|Enthusing Cheer]] |
+| Sadness | [[Spells/Level 1 spells listed/Words of Discouragement\|Words of Discouragement]] | [[Calm Emotions\|Calm Emotions]]   |
 ### Primordial Aspects
 
 | Aspect | Damage Type | Level 1            | Level 3              | Level 5           |
 | ------ | ----------- | ------------------ | -------------------- | ----------------- |
 | Air    | Lightning   | [[Spells/Cantrips Listed/Shocking Grasp\|Shocking Grasp]] | [[Spells/Level 1 spells listed/Longstrider\|Longstrider]]      | [[Gust of Wind\|Gust of Wind]]  |
-| Earth  | Acid        | [[Spells/Cantrips Listed/Earthen Fist\|Earthen Fist]]   | [[Earthen Uppercut\|Earthen Uppercut]] | [[Snakebite\|Snakebite]]     |
+| Earth  | Acid        | [[Spells/Cantrips Listed/Earthen Fist\|Earthen Fist]]   | [[Spells/Level 1 spells listed/Earthen Uppercut\|Earthen Uppercut]] | [[Snakebite\|Snakebite]]     |
 | Fire   | Fire        | [[Spells/Cantrips Listed/Fire Bolt\|Fire Bolt]]      | [[Spells/Level 1 spells listed/Burning Hands\|Burning Hands]]    | [[Scorching Ray\|Scorching Ray]] |
 | Water  | Cold        | [[Spells/Cantrips Listed/Ray of Frost\|Ray of Frost]]   | [[Spells/Level 1 spells listed/Ice Knife\|Ice Knife]]        | [[Freezing Fog\|Freezing Fog]]  |

@@ -14,7 +14,7 @@ Murexians have mollusk-shell heads with tentacled faces that resemble cephalopod
 **Speed**: 30 feet
 
 As a Murexian, you have these special traits
-	***Amphibious***. You can breathe air and water, and you have a Swim Speed equal to your Speed.
+	***Aquatic***. You can breathe air and water, and you have a Swim Speed equal to your Speed.
 	***Cold Resistance***. You have Resistance to Cold damage.
 	***Darkvision***. You have Darkvision with a range of 120 feet.
 	***Evolutionary Adaptation***. You have evolved a gift from Karkosa. Choose one of the following options.

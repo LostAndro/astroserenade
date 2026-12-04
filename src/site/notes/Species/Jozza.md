@@ -15,11 +15,12 @@ Jozza have coarse, gritty skin that can take on a wide range of colors, although
 
 As an Jozza, you have these special traits
 	***Aquatic***. You can breathe air and water, and you have a Swim Speed equal to your Speed.
+	***Bite***. You have powerful jaws you can use to make Unarmed Strikes. When you hit with your bite and deal damage, you deal 1d8 Piercing damage plus your Strength modifier. You can grapple with your bite.
 	***Bloodhunt***. You have Advantage on Wisdom checks to detect or track creatures that are missing any Hit Points.
 	***Darkvision***. You have Darkvision with a range of 60 feet.
 	***Frenzied Fury***. You have Advantage on attack rolls against a creature that is Bloodied.
 	***Ignore Pain***. When you take damage, you can take a Reaction to expend and roll one Hit Point Die. Reduce the triggering damage by an amount equal to the number rolled plus your Constitution modifier.
-	***Violent Delight***. When you deal damage while there is more than one enemy within 10 feet of you, you can deal an extra 1d4 damage. You can deal this extra damage only once per turn.
+	***Violent Delight***. When you deal damage while there is more than one enemy within 10 feet of you, you can deal an extra 1d4 damage of the same type. You can deal this extra damage only once per turn.
 	The extra damage die increases in size when you reach levels 5 (1d6), 11 (1d8), and 17 (1d10).
 
 ### Species Lineup
