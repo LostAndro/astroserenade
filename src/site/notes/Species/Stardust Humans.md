@@ -16,6 +16,6 @@ Humans are as diverse in appearance as they are in personality, and come in all 
 As a Stardust Humans, you have these special traits
 	***Harmonic Control***. As a Bonus Action, you can roll one Hit Point Die without expending it to regain a number of Hit Points equal to the number rolled plus your Proficiency Bonus. You can use this trait once, and you regain the use of it when you finish a Long Rest.
 	***Indomitable Spirit***. When you fail a saving throw, you can choose to succeed on it instead. Once you use this trait, you can’t do so again until you finish a Long Rest.
-	***Overcome***. When you roll a 1 or a 20 on a D20 Test, you gain Heroic Inspiration. If the roll has no stakes or consequences when you make it, this trait doesn’t function.
+	***Overcome***. When you roll a 1 or a 20 on a D20 Test, you gain Heroic Inspiration (you can't use it on the roll that grants it). If the roll has no stakes or consequences when you make it, this trait doesn’t function.
 	***Planetary Adaptation***. You gain an [[Origin feat\|Origin feat]] of your choice that has a homeworld prerequisite.
 

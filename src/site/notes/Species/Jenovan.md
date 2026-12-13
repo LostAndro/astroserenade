@@ -15,6 +15,7 @@ Jenovans have an appearance that betrays their genetically engineered origin, wi
 
 As an Jenovan, you have these special traits
 	***Bioengineered***. You have proficiency in the Acrobatics, Athletics, or Stealth skill.
+	***Force Strike***. When you hit a Large or smaller creature with an attack roll you can push the target 10 feet straight away, or give it the Prone condition. You can use this trait a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Short or Long Rest.
 	***Psionic Deflection***. When an attack roll hits you and its damage includes Bludgeoning, Piercing, or Slashing damage, you can take a Reaction to add your Proficiency bonus to your AC, possibly causing it to miss. If you make an attack miss this way, choose a creature you can see within 30 feet of you that isn’t behind Total Cover. The target takes 1d10 Force damage. You can take this Reaction a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.
 	***Telekinetic***. You know the [[Spells/Cantrips Listed/Kinetic Propulsion\|Kinetic Propulsion]] cantrip and the [[Spells/Cantrips Listed/Mage Hand\|Mage Hand]] cantrip (the hand is invisible). 
 	Intelligence, Wisdom, or Charisma is your spellcasting ability for it (choose the ability when you select this species).
@@ -22,6 +23,7 @@ As an Jenovan, you have these special traits
 	**Energy Reversal**. You can use your Psionic Deflection trait on attacks regardless of damage type.
 	**Genetic Perfection**. You gain Expertise in one of your skill proficiencies.
 	**Kinetic Levitation**. While you aren’t wearing Medium or Heavy armor, you have a Fly Speed equal to your Speed and can hover.
+	**Overpower**. Once on each of your turns, when you hit with an attack roll you can deal an extra 1d8 Force damage.
 
 ### Species Lineup
 ![Jenovanspread1.png](/img/user/images/Jenovanspread1.png)

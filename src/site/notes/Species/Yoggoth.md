@@ -15,6 +15,7 @@ Yoggoths appear like alien flies in a bipedal humanoid shape with both leathery 
 
 As a Yoggoth, you have these special traits
 	***Buzzing Wings***. You have a Fly Speed equal to your Speed. You can’t use this Fly Speed if you’re wearing Medium or Heavy armor.
+	***Elder Mind***. You have Resistance to Psychic damage.
 	***Hypnagogic Droning***. As a Bonus Action, you can create a vibration that resonates with your most alien dreams in a 20-foot Emanation originating from you. The droning lasts for 1 minute or until you lose your Concentration. When you create the Emanation, and at the start of each of your turns for the duration, each creature of your choice in that area must succeed on a Wisdom saving throw (DC 8 plus your Constitution modifier and Proficiency Bonus) or subtract 1d4 from ability checks and attack rolls until the start of your next turn. Once you use this Bonus Action, you can’t use it again until you finish a Long Rest.
 	***Lingering Dreams***. When you sleep, your dreams connect to the lingering echoes of the Eldest that created the yoggoth species, gifting you with knowledge you can’t explain. When you finish a Long Rest, you gain proficiency in one skill and with one tool of your choice until you make a different selection with this trait.
 	***Sole Survivor***. You have Advantage on saving throws made to avoid or end the Charmed, Exhaustion, or Poisoned conditions.

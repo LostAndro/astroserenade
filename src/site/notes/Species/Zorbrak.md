@@ -18,7 +18,7 @@ As a Zorbrak, you have these special traits
 	***Darkvision***. You have Darkvision with a range of 60 feet.
 	***Fearless***. You have Advantage on saving throws to avoid or end the Frightened condition.
 	***Prey Stalker***. You have proficiency in the Perception, Stealth, or Survival skill.
-	***Scything Claws***. You have a second pair of arms that end in sharp, blade-like claws that you can use to make Unarmed Strikes (Damage option only) with the Finesse property. On a hit, your claws deal 1d8 Slashing damage plus your ability modifier instead of the normal damage of an Unarmed Strike.
+	***Scything Claws***. You have a second pair of arms that end in sharp, organic blades. They are Simple Melee weapons with the Finesse property that deal 1d8 Slashing damage.
 	Additionally, if you have Advantage on an attack roll using your claws, it scores a Critical Hit on a roll of 19 or 20 on the d20.
 	***Wraithform***. As a Bonus Action, you magically gain the Invisible condition until the start of your next turn or until you make a damage roll or force someone to make a saving throw. When the Invisible condition on you from this trait ends, you treat Half Cover as Three-Quarters Cover until the end of your next turn. You can use this Bonus Action a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.
 

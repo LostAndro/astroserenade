@@ -15,7 +15,8 @@ The physical form of cygnians is comprised of starstuff, with resilient skin and
 
 As an Cygnian, you have these special traits
 	***Ageless***. You don't suffer from or die of old age.
-	***Darkvision***. You have Darkvision with a range of 60 feet.
+	***Darkvision***. You have Darkvision with a range of 60 feet, and you can see in Darkness within that range as if it were Bright Light.
+	***Divine Ascent***. You have a Fly Speed equal to half your Speed.
 	***Epic Resolve***. You have Advantage on saving throws to avoid or end the Frightened condition.
 	***Glory of Agathos***. You are marked by one of the triads of Agathos: Beacon, Chronicle, Fountain, or Tower (choose the triad when you select this species). You can take a Bonus Action to gain a benefit determined by your triad.
 	Once you use this Bonus Action, you can’t use it again until you finish a Long Rest unless you expend Heroic Inspiration to use it again.
@@ -24,8 +25,6 @@ As an Cygnian, you have these special traits
 	**Fountain**. Touch a creature and roll a number of d6s equal to your Proficiency Bonus. The target gains Temporary Hit Points equal to the total rolled, which vanish after 1 minute.
 	**Tower**. For 1 minute, when you take damage, you can take a Reaction to reduce the damage taken by 1d12 plus your Proficiency Bonus.
 	***Made of Stars***. You have Resistance to Radiant damage. When you take Radiant damage, you can take a Reaction to redirect some of the energy. The next time you deal damage before the end of your next turn, one target takes an extra 1 d6 Radiant damage.
-	***Starfall***. When you fall at least 10 feet, you can take a Reaction to either slow or speed your fall until the start of your next turn. If you slow your fall, you fall only 60 feet and take no falling damage if you land during that time.
-	If you speed your fall, you descend with comet-like force. You have Resistance to the fall's damage, and one creature within 5 feet of you during the fall takes 2 d6 Radiant damage.
 
 ### Species Lineup
 ![Cygnianspread1.png](/img/user/images/Cygnianspread1.png)

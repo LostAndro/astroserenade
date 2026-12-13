@@ -14,11 +14,11 @@ Widely varied in shape and size, pakku appear as bipedal plants with spiny cactu
 **Speed**: 30 feet
 
 As an Pakku, you have these special traits
-	***Cactus Spines***. Your body is covered in fine, sharp spines you can use to make Unarmed Strikes or use as a Thrown weapon with a normal range of 20 feet and a long range of 60 feet. When you hit with your spines and deal damage with them, you can deal 1d6 Piercing damage plus your Strength modifier instead of the normal damage for an Unarmed Strike. Your spines have the Finesse property.
-	***Dissolving Enzymes***. When you deal damage with an Unarmed Strike, a weapon with the Thrown property, or your Spiney Defense trait, you can deal an extra 1d6 Acid or Poison damage. You can use this trait a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.
+	***Cactus Spines***. When you deal damage with an Unarmed Strike, you can deal 1d6 Piercing damage plus your ability modifier. Additionally, When a creature grapples you, it takes 1d6 Piercing damage.
+	***Deadly Aim***. When you miss with an attack roll, you can reroll it with Advantage. Once this causes you to hit instead, you can't use this trait again until you finish a Short or Long Rest.
+	***Enzyme Infusion***. Once per turn when you deal damage, you can deal an extra 1d6 Acid or Poison damage (choose when you deal damage) to one target. If the target is a creature, it has the Poisoned condition until the start of your next turn. You can use this trait a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.
 	***Fibrous Body***. You have Resistance to Acid and Poison damage.
 	***Photosynthesis***. When you finish a Short Rest in Bright Light and expend Hit Point Dice to regain Hit Points, you can roll each expended die twice and use the higher roll. After using this trait, you don’t gain Exhaustion levels from malnutrition for 24 hours.
-	***Prickly Skin***. When a creature grapples you, it takes 1d6 Piercing damage.
 
 ### Species Lineup
 ![Pakkuspread.png](/img/user/images/Pakkuspread.png)

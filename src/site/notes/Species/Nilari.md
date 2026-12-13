@@ -18,8 +18,8 @@ As a Nilari, you have these special traits
 	You can use this Breath Weapon a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.
 	***Darkvision***. You have Darkvision with a range of 120 feet.
 	***Psychic Fortitude***. You have Advantage on Intelligence, Wisdom, and Charisma saving throws.
-	***Void Acclimation***. You have Resistance to Necrotic damage and Psychic damage.
-	***Wyrmhole Slip***. As a Bonus Action, you can teleport up to 30 feet to an unoccupied space you can see. Until the end of the turn, the area within 10 feet of your starting or destination space (your choice) is Difficult Terrain for your enemies. You can use this Bonus Action a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.
+	***Void Acclimation***. You have Resistance to Necrotic damage or Psychic damage (chosen when you select this species).
+	***Wyrmhole Slip***. As a Bonus Action, you can teleport up to 30 feet to an unoccupied space you can see. Until the start of your next turn, space warps in the area within 10 feet of your starting or destination space (your choice), making it Difficult Terrain for your enemies during that time. You can use this Bonus Action a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.
 
 ### Species Lineup
 ![Nilarispread1.png](/img/user/images/Nilarispread1.png)![Nilarispread2.png](/img/user/images/Nilarispread2.png)

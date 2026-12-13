@@ -15,11 +15,11 @@ Rangor generally have broad, bulky builds with proportionally long arms that end
 
 As a Rangor, you have these special traits
 	***Burrowing***. You have a Burrow Speed equal to your Speed.
-	***Claws***. You have claws you can use to make Unarmed Strikes. When you hit and deal damage with them, you can deal 1d8 Slashing damage plus your Strength modifier instead of the normal damage of an Unarmed Strike, and the target also has the Grappled condition.
+	***Claws***. You have claws you can use to make Unarmed Strikes. When you hit with your claws and deal damage with them, you can deal 1d8 Slashing damage plus your Strength modifier, and if the target is no more than one size larger than you, it has the Grappled condition.
 	***Darkvision***. You have Darkvision with a range of 120 feet.
 	***Momentum***. You can take the Dash action as a Bonus Action. When you do so, the next time you deal damage before the end of the turn, the target takes extra Force damage equal to your Proficiency Bonus. You can use this trait a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.
 	***Powerful Build***. You have Advantage on D20 Tests you make to end the Grappled condition. You also count as one size larger when determining your carrying capacity.
-	***Unstoppable Force***. Starting at character level 3, when you use your Momentum trait, you become an overwhelming focal point of force until the end of the turn. For the duration, the damage die of your claws increases to 1d10, you ignore Difficult Terrain, you deal double damage to objects and structures, and you can move into the space of an object and make one Unarmed Strike against it. If you destroy the object with that attack, you can keep moving, otherwise you return to the space you left and your movement ends.
+	***Unstoppable Force***. Starting at character level 3, when you use your Momentum trait, you become an overwhelming focal point of force until the end of the turn. For the duration, the damage die of your claws increases to 1d10, you ignore Difficult Terrain, you deal double damage to objects and structures, and you can move into the space of an object and make one Unarmed Strike against it as part of the same Bonus Action. If you destroy the object with that attack, you can keep moving, otherwise you return to the space you left and your movement ends.
 
 ### Species Lineup
 ![Rangerspread1.png](/img/user/images/Rangerspread1.png)![Rangerspread2.png](/img/user/images/Rangerspread2.png)

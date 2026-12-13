@@ -15,13 +15,13 @@ Unified by bright colors and exaggerated proportions, a bitlings’s appearance 
 
 As an Bitling, you have these special traits
 	***Collectible Drop***. When you finish a Long Rest, you gain a token that looks like a digital collectible (coin, ring, gem, etc.). When you fail a D20 Test, you can expend one token to add 1 d4 to the total, potentially causing it to succeed instead.
-	When an enemy within 30 feet of you is reduced to 0 Hit Points, a token appears in its space and remains for 1 minute or until you collect it. You can have a maximum number of tokens equal to your Proficiency Bonus at one time.
+	When an enemy within 30 feet of you is reduced to 0 Hit Points, a token appears in its space and remains for 1 minute or until you collect it. You can have a maximum number of tokens equal to twice your Proficiency Bonus at one time.
 	***Arcade Archetype***. Your Arcadian nature grants you certain benefits. Choose Soaring, Strong, or Swift:
 	**Soaring**. You have a Fly Speed equal to your Speed while you're not wearing Medium or Heavy armor. As a Magic action, you can expend a token and touch an ally to give it a Fly Speed equal to your Fly Speed for 1 minute.
 	**Strong**. You have a Climb Speed equal to your Speed, and you have Advantage on Strength checks and Strength saving throws. Additionally, once per turn when you hit a target with an attack roll, you can expend a token to push the target up to 20 feet straight away. If the target is an object, it takes double damage from your attack.
-	**Swift**. Your Speed increases by 5 feet. As a Bonus Action, you can expend a token to take the Dash action. When you do, until the start of your next turn, your Speed is doubled and your movement doesn’t provoke Opportunity Attacks.
-	***Checkpoint***. As a Magic action, you can expend a token to create a shimmering checkpoint on a surface you touch. The checkpoint lasts for 24 hours or until you use this action again. While you're on the same plane of existence, as a Magic action, you can teleport to the point, appearing in its space or the closest unoccupied space. When you do, you can expend a token to bring a willing creature you touch with you.
-	***Respawn***. When you drop to 0 Hit Points and don’t die outright, you can expend a token you’re carrying to drop to 1 Hit Point instead. Once you use this trait, you can’t use it again until you finish a Long Rest.
+	**Swift**. Your Speed is 40 feet. As a Bonus Action, you can expend a token to increase your Speed by 30 feet util the end of your turn, and take the Dash action. Your movement doesn't provoke Opportunity Attacks during that turn.
+	***Checkpoint***. As a Magic action, you can touch a surface that can support you and expend a token to create a shimmering checkpoint. The checkpoint lasts for 24 hours or until you use this action again. While you're on the same plane of existence, as a Magic action, you can teleport to the point, appearing in its space or the closest unoccupied space. When you do, you can expend a token to bring a willing creature you touch with you.
+	***Respawn***. When you drop to 0 Hit Points and don’t die outright, you can expend a token you’re carrying to drop to 1 Hit Point instead and can teleport to your checkpoint if you have one on the same plane of existence. Once you use this trait, you can’t use it again until you finish a Long Rest.
 
 ### Species Lineup
 ![Bitlingspread1.png](/img/user/images/Bitlingspread1.png)
