@@ -11,4 +11,4 @@ You have absorbed the essence of your home’s psychically awakened nature or wo
 
 ***Psychic Resistance.*** You have Resistance to Psychic damage.
 
-***Resilient Mind.*** You have Advantage on saving throws to avoid or end the Charmed or Frightened conditions.
+***Resilient Mind.*** When you fail a saving throw using Intelligence, Wisdom, or Charisma, you can add 1d4 to the total, possibly causing it to succeed instead. You can use this benefit a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.

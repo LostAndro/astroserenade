@@ -9,6 +9,6 @@ Source: Neon Odyssey: Outrunner's Handbook
 
 You have absorbed the essence of your home’s technological nature or world soul, gaining the following benefits.
 
-***Lightning Resistance.*** You have Resistance to Lightning damage
+***Lightning Resistance.*** You have Resistance to Lightning damage or Poison damage (your choice).
 
-***Techgnostic.*** You gain proficiency in the Computers or Technology skill, and you speak SIGNAL.
+***Techgnostic.*** You gain proficiency in the Arcana, Computers, or Technology skill, and you know SIGNAL.

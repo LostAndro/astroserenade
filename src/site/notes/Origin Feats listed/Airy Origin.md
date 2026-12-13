@@ -9,6 +9,6 @@ Source: Neon Odyssey: Outrunner's Handbook
 
 You have absorbed the essence of your home’s airy nature or world soul, gaining the following benefits.
 
-***Damage Resistance.*** You have Resistance to falling damage, Lightning damage, or Thunder damage (chosen when you select this feat).
+***Damage Resistance.*** You have Resistance to Lightning damage, Thunder damage, or damage you take from a fall (choose when you select this feat).
 
-***Lasting Breath.*** You can hold your breath for a number of hours equal to 3 plus your Constitution modifier (minimum of +1).
+***Wind's Swiftness.*** Your Speed increases by 5 feet

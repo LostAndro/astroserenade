@@ -11,4 +11,4 @@ You have absorbed the essence of your home’s chilling nature or world soul, ga
 
 ***Cold Resistance.*** You have Resistance to Cold damage.
 
-***Winter Walker.*** You ignore Difficult Terrain caused by snow or ice, and while touching snow or ice you have Tremorsense with a range of 60 feet.
+***Winter Walker.*** You ignore Difficult Terrain caused by snow or ice, and while touching snow or ice, you have Tremorsense with a range of 60 feet.
