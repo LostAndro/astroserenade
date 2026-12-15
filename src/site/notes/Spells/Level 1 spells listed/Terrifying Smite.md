@@ -4,7 +4,7 @@
 
 # Terrifying Smite
 Source: Neon Odyssey - Outrunner's Handbook
-_Level 1 Enchantment (Enforcer)_
+_Level 1 Illusion (Enforcer)_
 
 **Casting Time:** Bonus Action, which you take immediately after hitting a target with a Melee weapon or an Unarmed Strike
 **Range:** Self

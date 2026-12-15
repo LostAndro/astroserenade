@@ -4,13 +4,13 @@
 
 # Bone Shield
 Source: Steinhardt's Guide to the Eldritch Hunt
-_Level 1 Transmutation (Cryptist, Primalist, Tracer)_
+_Level 1 Abjuration (Cryptist, Primalist, Tracer)_
 
 **Casting Time:** Reaction, which you take when you are hit by an attack
 **Range:** Self
 **Components:** V, S
-**Duration:** The damage reduction increases by 1d12 for each slot level above 1st.
+**Duration:** Instantaneous
 
-You generate a barrier of elongated femurs that protects you. You reduce the incoming damage by 1d12, and if the attacking enemy is within 10 feet of you, the osseous barrier explodes, dealing slashing damage to them equal to the amount reduced.
+You generate a barrier of elongated femurs that protects you. You reduce the incoming damage by 1d12, and if the attacker is within 10 feet of you, the osseous barrier explodes, dealing Slashing damage to the attacker equal to the amount reduced.
 
 **Using a Higher-Level Spell Slot.** The damage reduction increases by 1d12 for each slot level above 1st.

@@ -4,7 +4,7 @@
 
 # Cage Match
 Source: Neon Odyssey - Outrunner's Handbook
-_Level 1 Conjuration (Enforcer)_
+_Level 1 Enchantment (Enforcer)_
 
 **Casting Time:** Bonus Action
 **Range:** 30 feet  
